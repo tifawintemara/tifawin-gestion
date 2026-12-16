@@ -5,8 +5,8 @@
   "start_url": "/tifawin-gestion/",
   "scope": "/tifawin-gestion/",
   "display": "standalone",
-  "theme_color": "#8E4257",
-  "background_color": "#8E4257",
+  "theme_color": "#3D1A5B",
+  "background_color": "#3D1A5B",
   "icons": [
     {
       "src": "/tifawin-gestion/icone.svg",
