@@ -1,0 +1,17 @@
+name: Noms de fournisseurs
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Aucun nom de fournisseur dans assets/
+        run: node scripts/verifier-noms-fournisseurs.mjs
