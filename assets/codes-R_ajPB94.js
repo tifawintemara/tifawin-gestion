@@ -1,0 +1,1 @@
+function e(e){return e.trim().replace(/[\s-]/g,``)}function t(t,n){let r=e(n);if(r)return t.find(t=>t.code_barres!=null&&e(t.code_barres)===r)}export{t as n,e as t};
